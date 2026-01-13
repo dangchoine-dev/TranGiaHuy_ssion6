@@ -1,0 +1,32 @@
+.d1 {
+    font-family: cursive;
+    background-color: burlywood;
+    text-align: center;
+}
+.h2 {
+    font-family: cursive;
+}
+.a {
+    font-family: cursive;
+    background-color: burlywood;
+}
+.d2 {
+    font-family: cursive;
+}
+.d3 {
+    font-family: cursive;
+}
+* {
+    background-color: rgb(224, 181, 96);
+}
+.footer {
+    background-color: saddlebrown;
+    text-align: center;
+}
+.a1 {
+    text-align: center;
+}
+.d9 {
+    text-align: center;
+    background-color: burlywood;
+}
